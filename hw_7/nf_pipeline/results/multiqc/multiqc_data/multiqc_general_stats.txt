@@ -1,0 +1,5 @@
+Sample	fastqc-percent_duplicates	fastqc-percent_gc	fastqc-avg_sequence_length	fastqc-median_sequence_length	fastqc-percent_fails	fastqc-total_sequences
+sample_1_R1	0.6666666666666714	38.0	100.0	100	0.0	0.0003
+sample_1_R2	0.6666666666666714	38.0	100.0	100	0.0	0.0003
+sample_2_R1	0.6666666666666714	37.0	100.0	100	0.0	0.0003
+sample_2_R2	0.6666666666666714	37.0	100.0	100	0.0	0.0003

@@ -1,0 +1,5 @@
+Sample	Top overrepresented sequence	Sum of remaining overrepresented sequences
+sample_1_R1	0.67	98.35000000000001
+sample_1_R2	0.67	98.35000000000001
+sample_2_R1	0.67	98.35000000000001
+sample_2_R2	0.67	98.35000000000001
